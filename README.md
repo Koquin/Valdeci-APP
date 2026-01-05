@@ -1,16 +1,48 @@
-# sistema_de_vendas_valdeci
+# Sistema de Vendas Valdeci
 
-A new Flutter project.
+Sistema mobile de gerenciamento de vendas e controle de dívidas desenvolvido em Flutter.
 
-## Getting Started
+## Funcionalidades
 
-This project is a starting point for a Flutter application.
+- 📦 Cadastro e gestão de produtos (por unidade ou peso)
+- 👥 Cadastro e gerenciamento de clientes
+- 🛒 Registro de compras e vendas fiadas
+- 💰 Controle de pagamentos e histórico de transações
+- 📊 Visualização de dívidas e detalhes de compras
+- ✏️ Assinatura digital para confirmação de pagamentos
 
-A few resources to get you started if this is your first Flutter project:
+## Requisitos
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter SDK 3.0+
+- Dart 3.0+
+- Backend API rodando (configurar URL em `produto_controller.dart` e `cliente_controller.dart`)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Instalação
+
+```bash
+# Clone o repositório
+git clone [URL_DO_REPO]
+
+# Entre na pasta do projeto
+cd sistema_de_vendas_valdeci
+
+# Instale as dependências
+flutter pub get
+
+# Execute o app
+flutter run
+```
+
+## Configuração
+
+Configure a URL do backend nos controllers:
+- `lib/controllers/produto_controller.dart`
+- `lib/controllers/cliente_controller.dart`
+
+## Tecnologias
+
+- Flutter & Dart
+- HTTP package para requisições API
+- Google Fonts (JetBrains Mono)
+- Signature package para assinaturas digitais
+
